@@ -1,5 +1,4 @@
 .video {
-    cursor: pointer;
     background-color: $color-accent;
     position: relative;
     // aspect ratio box
@@ -19,10 +18,11 @@
     height: calc(1080 / 1920 * 100vw);
 }
 
-.video__content video{
+.video__content img {
     opacity: 0.3;
     display: block;
     width: 100vw;
+    height: 100%;
     // height: calc(1080 / 1920 * 100%);
     object-fit: cover;
 }

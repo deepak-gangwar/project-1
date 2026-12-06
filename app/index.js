@@ -1,10 +1,8 @@
 import SmoothScroll from './components/smoothScroll'
-import Cursor from './components/cursor'
 import Preloader from './components/preloader'
 import ConsoleStyles from './components/console'
 import { check } from './utils/check'
 import Carousel from './components/carousel'
-import VideoPlayer from './components/videoPlayer'
 
 class App {
     constructor() {
@@ -17,13 +15,11 @@ class App {
         this.createConsoleStyles()
         this.init()
         this.createCarousel()
-        this.createVideoPlayer()
     }
 
     init() {
         if(!check.isMobile()) {
             new SmoothScroll(this.element, this.elements)
-            new Cursor()
         }
     }
 
@@ -37,10 +33,6 @@ class App {
 
     createCarousel() {
         this.carousel = new Carousel()
-    }
-
-    createVideoPlayer() {
-        this.videoPlayer = new VideoPlayer()
     }
 }
 
