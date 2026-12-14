@@ -20,10 +20,6 @@ module.exports = merge(
             // Set it to true to open your default browser.
             open: true,
 
-            // devServer.https
-            // By default, dev-server will be served over HTTP. 
-            // It can optionally be served over HTTPS by setting it to true
-            https: false,
             
             // devServer.allowedHosts
             // This option allows you to whitelist services that are allowed to access the dev server.
